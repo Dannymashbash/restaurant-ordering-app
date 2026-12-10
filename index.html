@@ -1,6 +1,9 @@
 <html>
 
 <head>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link href="https://fonts.googleapis.com/css2?family=Smythe&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="index.css">
     <link rel="stylesheet" href="index.css">
 </head>
 
@@ -8,28 +11,28 @@
     <!-- Header section -->
     <header class="hero-section">
         <div class="hero-section-text">
-            <h1>Jimmy Dinner</h1>
+            <h1>Jimmy's Dinner</h1>
             <h2>The best burgers and pizzas in town.</h2>
         </div>
     </header>
 
-    <section class="menu-section">
+    <main class="menu-section">
 
         <article class="menu-item">
             <div class="item-box">
-            <div>
-                <h1 class="item-graphic">🍕</h1>
+                <div>
+                    <h1 class="item-graphic">🍕</h1>
+                </div>
+                <div>
+                    <p class="item-title">Pizza</p>
+                    <p class="item-description">pepperoni,mushrom,mozarella</p>
+                    <p class="item-price">R140</p>
+                </div>
             </div>
-            <div>
-                <p class="item-title">Pizza</p>
-                <p class="item-description">pepperoni,mushrom,mozarella</p>
-                <p class="item-price">R140</p>
-            </div>
-            </div>
-                    <button class="add-btn" aria-label="Add pizza">+</button>
+            <button class="add-btn" aria-label="Add pizza">+</button>
         </article>
-        
-                <article class="menu-item">
+
+        <article class="menu-item">
             <div class="item-box">
                 <div>
                     <h1 class="item-graphic">🍔</h1>
@@ -42,8 +45,8 @@
             </div>
             <button class="add-btn" aria-label="Add hamburger">+</button>
         </article>
-        
-                <article class="menu-item">
+
+        <article class="menu-item">
             <div class="item-box">
                 <div>
                     <h1 class="item-graphic">🍺</h1>
@@ -55,14 +58,40 @@
                 </div>
             </div>
             <button class="add-btn" aria-label="Add beer">+</button>
-      </article>
+        </article>
+    </main>
+
+    <section class="checkout-section hidden-section">
+        <p class="checkout-title">Your order</p>
+
+        <div class="checkout-item-row hidden-section">
+            <p class="checkout-item">Pizza</p>
+            <button class="remove-item-btn">remove</button>
+            <p class="checkout-item-price">R140</p>
+
+        </div>
     </section>
 
-    <section class="checkout-section">
-        <p class="checkout-title">Your order</p>
-        <p class="checkout-item">Pizza </p>
-        <button class="remove-item-btn">remove</button>
+    <section class="total-section hidden-section">
+        <p class="total-label">Total price:</p>
+        <p class="total-price">R140</p>
     </section>
+
+
+    <button class="btn hidden-section" id="total-btn">Complete order</button>
+
+    <section class="payment-gateway-section hidden-section">
+        <h3>Enter card details</h3>
+        <input type="text" id="name" name="name" placeholder="Enter your name" required>
+        <input type="text" id="card-number" name="card-number" placeholder="Enter card number" required>
+        <input type="text" id="cvv" name="cvv" placeholder="Enter CVV" required>
+        <button class="btn" id="pay-btn">Pay</button>
+    </section>
+    
+    <section class="order-details hidden-section">
+        <p>Thanks James! Your order is on its way!</p>
+    </section>
+
 
     <script src="index.js"></script>
 </body>

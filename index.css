@@ -23,13 +23,20 @@ h2 {
     line-height: 1px;
 }
 
+button:focus,
+button:active {
+    outline: none;
+    box-shadow: none;
+}
+
+
 
 /* Sections */
 
 /* Hero */
 .hero-section {
     margin: 0 auto;
-    min-width: 600px;
+    width: 100%;
     height: 167px;
     background-image: url("https://images.unsplash.com/photo-1616645500344-209060c84970?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D");
     background-size: cover;
@@ -37,7 +44,7 @@ h2 {
 }
 
 .hero-section-text {
-    padding: 27px ;
+    padding: 27px;
     width: 508px;
     margin: auto;
 }
@@ -45,14 +52,16 @@ h2 {
 /* Menu */
 .menu-section {
     margin: 67px auto;
-    width: 508px;
+    max-width: 508px;
 }
 
 .item-box {
-    width: 300px;
+    flex: 1;
+    /* was width: 300px */
     display: flex;
-    justify-content: space-between;
-
+    align-items: center;
+    gap: 30px;
+    /* space between emoji and text */
 }
 
 .menu-item {
@@ -75,34 +84,58 @@ h2 {
     border: 2px solid #DEDEDE;
 }
 
-.item-graphic{
-  font-size: 70px;
+.item-graphic {
+    font-size: 70px;
+    line-height: 1;
+    /* overrides the h1 line-height: 10px */
+    margin: 0;
 }
 
-.item-title{
+.item-title {
     font-size: 28px;
     line-height: 0px;
     color: #000000;
 }
 
-.item-description{
+.item-description {
     font-size: 16px;
     line-height: 0px;
-    color: #8B8B8B; 
+    color: #8B8B8B;
 }
 
-.item-price{
+.item-price {
     font-size: 20px;
     line-height: 0px;
     color: #000000;
 }
 
 /* Checkout */
+
 .checkout-section {
-    width: 508px;
+    max-width: 508px;
+    width: 90%;
     margin: 0 auto;
     color: #000000;
-    display: block;
+    border-bottom: 3px solid #393333;
+    /* the line above "Total price" */
+}
+
+
+.checkout-item-row {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    gap: 10px;
+    padding-bottom: 20px;
+}
+
+.checkout-item,
+.checkout-item-price {
+    margin: 0;
+}
+
+.checkout-item-price {
+    margin-left: auto;
 }
 
 .checkout-title {
@@ -114,7 +147,6 @@ h2 {
 .checkout-item {
     font-size: 20px;
     color: #000000;
-    display: inline-block;
 }
 
 .remove-item-btn {
@@ -122,4 +154,102 @@ h2 {
     border: none;
     color: #BBBBBB;
     cursor: pointer;
+}
+
+/* Total */
+
+.total-section {
+    max-width: 508px;
+    width: 90%;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #000000;
+    font-size: 20px;
+}
+
+.total-label,
+.total-price {
+    margin: 20px 0;
+}
+
+
+.btn {
+    display: block;
+    width: 90%;
+    max-width: 508px;
+    margin: 20px auto 40px;
+    padding: 18px 0;
+    border: none;
+    border-radius: 5px;
+    font-weight: bolder;
+    color: #FFFFFF;
+    background-color: #16DB99;
+    cursor: pointer;
+}
+
+/* Payment gateway */
+.payment-gateway-section {
+    max-width: 508px;
+    width: 90%;
+    margin: 0 auto;
+    color: #000000;
+}
+
+.payment-gateway-section h3 {
+    font-size: 28px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: bold;
+    text-align: center;
+    color: #000000;
+    margin: 30px 0;
+}
+
+.payment-gateway-section input {
+    display: block;
+    box-sizing: border-box;
+    width: 100%;
+    margin: 0 auto 20px;
+    padding: 18px 20px;
+    font-size: 18px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: #000000;
+    border: 1px solid #8B8B8B;
+    border-radius: 5px;
+    background: #FFFFFF;
+}
+
+.payment-gateway-section input::placeholder {
+    color: #757575;
+}
+
+.payment-gateway-section .btn {
+    width: 100%;
+    margin: 40px 0;
+    font-weight: bold;
+}
+
+/* Order details */
+.order-details {
+    max-width: 508px;
+    width: 90%;
+    margin: 30px auto;
+    padding: 30px 20px;
+    box-sizing: border-box;
+    background-color: #E9FFF5;
+    border-radius: 5px;
+    text-align: center;
+}
+
+.order-details p {
+    margin: 0;
+    font-size: 28px;
+    color: #0B5D3B;
+}
+
+
+/* Visibility */
+.hidden-section {
+  display: none;
 }
