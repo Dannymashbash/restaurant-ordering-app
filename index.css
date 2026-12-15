@@ -30,7 +30,6 @@ button:active {
 }
 
 
-
 /* Sections */
 
 /* Hero */
@@ -57,11 +56,9 @@ button:active {
 
 .item-box {
     flex: 1;
-    /* was width: 300px */
     display: flex;
     align-items: center;
     gap: 30px;
-    /* space between emoji and text */
 }
 
 .menu-item {
@@ -87,7 +84,6 @@ button:active {
 .item-graphic {
     font-size: 70px;
     line-height: 1;
-    /* overrides the h1 line-height: 10px */
     margin: 0;
 }
 
@@ -113,11 +109,9 @@ button:active {
 
 .checkout-section {
     max-width: 508px;
-    width: 90%;
+    width: 100%;
     margin: 0 auto;
     color: #000000;
-    border-bottom: 3px solid #393333;
-    /* the line above "Total price" */
 }
 
 
@@ -127,6 +121,7 @@ button:active {
     width: 100%;
     gap: 10px;
     padding-bottom: 20px;
+    border-bottom: 3px solid #393333;
 }
 
 .checkout-item,
@@ -145,7 +140,7 @@ button:active {
 }
 
 .checkout-item {
-    font-size: 20px;
+    font-size: 28px;
     color: #000000;
 }
 
@@ -160,7 +155,6 @@ button:active {
 
 .total-section {
     max-width: 508px;
-    width: 90%;
     margin: 0 auto;
     display: flex;
     justify-content: space-between;
@@ -174,10 +168,13 @@ button:active {
     margin: 20px 0;
 }
 
+.total-label{
+    font-size: 28px;
+}
 
 .btn {
     display: block;
-    width: 90%;
+    width: 100%;
     max-width: 508px;
     margin: 20px auto 40px;
     padding: 18px 0;
@@ -187,16 +184,6 @@ button:active {
     color: #FFFFFF;
     background-color: #16DB99;
     cursor: pointer;
-}
-
-.add-btn,
-.btn {
-    transition: transform 0.1s ease;
-}
-
-.add-btn:active,
-.btn:active {
-    transform: scale(0.95);
 }
 
 /* Payment gateway */
@@ -258,8 +245,7 @@ button:active {
     color: #0B5D3B;
 }
 
-
 /* Visibility */
 .hidden-section {
-    display: none;
+  display: none;
 }
