@@ -189,6 +189,16 @@ button:active {
     cursor: pointer;
 }
 
+.add-btn,
+.btn {
+    transition: transform 0.1s ease;
+}
+
+.add-btn:active,
+.btn:active {
+    transform: scale(0.95);
+}
+
 /* Payment gateway */
 .payment-gateway-section {
     max-width: 508px;
@@ -251,5 +261,5 @@ button:active {
 
 /* Visibility */
 .hidden-section {
-  display: none;
+    display: none;
 }

@@ -16,52 +16,10 @@
         </div>
     </header>
 
-    <main class="menu-section">
-
-        <article class="menu-item">
-            <div class="item-box">
-                <div>
-                    <h1 class="item-graphic">🍕</h1>
-                </div>
-                <div>
-                    <p class="item-title">Pizza</p>
-                    <p class="item-description">pepperoni,mushrom,mozarella</p>
-                    <p class="item-price">R140</p>
-                </div>
-            </div>
-            <button class="add-btn" aria-label="Add pizza">+</button>
-        </article>
-
-        <article class="menu-item">
-            <div class="item-box">
-                <div>
-                    <h1 class="item-graphic">🍔</h1>
-                </div>
-                <div>
-                    <p class="item-title">Hamburger</p>
-                    <p class="item-description">beef,cheese,lettuce</p>
-                    <p class="item-price">R80</p>
-                </div>
-            </div>
-            <button class="add-btn" aria-label="Add hamburger">+</button>
-        </article>
-
-        <article class="menu-item">
-            <div class="item-box">
-                <div>
-                    <h1 class="item-graphic">🍺</h1>
-                </div>
-                <div>
-                    <p class="item-title">Beer</p>
-                    <p class="item-description">grain,hops,yeast,water</p>
-                    <p class="item-price">R30</p>
-                </div>
-            </div>
-            <button class="add-btn" aria-label="Add beer">+</button>
-        </article>
+    <main class="menu-section" id="menu-section">
     </main>
 
-    <section class="checkout-section hidden-section">
+    <section class="checkout-section hidden-section" id="checkout-section">
         <p class="checkout-title">Your order</p>
 
         <div class="checkout-item-row hidden-section">
@@ -72,7 +30,7 @@
         </div>
     </section>
 
-    <section class="total-section hidden-section">
+    <section class="total-section hidden-section" id="total-section">
         <p class="total-label">Total price:</p>
         <p class="total-price">R140</p>
     </section>
@@ -80,7 +38,7 @@
 
     <button class="btn hidden-section" id="total-btn">Complete order</button>
 
-    <section class="payment-gateway-section hidden-section">
+    <section class="payment-gateway-section hidden-section" id="payment-gateway-section">
         <h3>Enter card details</h3>
         <input type="text" id="name" name="name" placeholder="Enter your name" required>
         <input type="text" id="card-number" name="card-number" placeholder="Enter card number" required>
@@ -88,12 +46,12 @@
         <button class="btn" id="pay-btn">Pay</button>
     </section>
     
-    <section class="order-details hidden-section">
+    <section class="order-details hidden-section" id="order-details">
         <p>Thanks James! Your order is on its way!</p>
     </section>
 
 
-    <script src="index.js"></script>
+    <script src="index.js" type="module"></script>
 </body>
 
 </html>
